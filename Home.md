@@ -1,7 +1,4 @@
-Welcome to the commnuity-monitors wiki!
-# This is the wiki
-
-# Project Website: Community Monitors Mapping project
+# Project Wiki: Community Monitors Mapping project
 
 > tracing associations
 
@@ -91,6 +88,13 @@ Enrich the data content from collection, storage and sending.
 - [ ] strategize on how to reach politicians
 - [ ] strategize on how to reach mining companies
 - [ ] strategize on how to reach ...
+
+
+
+
+***
+# References
+[1] Reference 1
 
 ### Support or Contact
 
