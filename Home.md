@@ -1,3 +1,12 @@
+
+```mermaid
+graph TD;
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
+
 # Project Wiki: Community Monitors Mapping project
 
 [Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
