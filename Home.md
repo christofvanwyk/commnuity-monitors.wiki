@@ -1,5 +1,7 @@
 # Project Wiki: Community Monitors Mapping project
 
+[Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
+
 > tracing associations
 
 ## Quick Links
