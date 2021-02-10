@@ -5,10 +5,8 @@
 > tracing associations
 
 ## Quick Links
-* [current version of the community-monitors map](Map_Index.html "Index Map")
+* [current version of the community-monitors map](https://christofvanwyk.github.io/commnuity-monitors/Map_Index.html "Index Map")
 * [view and comment the community monitors database here](https://docs.google.com/spreadsheets/d/1KQE_r0g6fgniXlygYdSrsEwZin0JXl1YzNrDSsG8pS8/edit?usp=sharing)
-* [Edit this page](https://github.com/christofvanwyk/commnuity-monitors/edit/gh-pages/index.md "Markdown Editor")
-references <sup>[1](https://github.com/christofvanwyk/commnuity-monitors/wiki#references)</sup>
 
 ## Introduction
 
