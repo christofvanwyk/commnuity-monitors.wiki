@@ -1,9 +1,3 @@
-###  Quick Links
-* [current version of the community-monitors map](https://christofvanwyk.github.io/commnuity-monitors/Map_Index.html "Index Map")
-* [view and comment the community monitors database here](https://docs.google.com/spreadsheets/d/1KQE_r0g6fgniXlygYdSrsEwZin0JXl1YzNrDSsG8pS8/edit?usp=sharing)
-[Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
-
-
 # What is goal of the Project?
 
 This digitally focussed project seeks to work on 2 interrelated levels.
@@ -16,16 +10,20 @@ Apart from using available smartphones to their full capacity (eg. gps, video), 
 Above all, a digital workflow can be partially automamted, making it possible to spend more time doing activism and less time doing tedious work. 
 
 > 1.1. test/taylor different digital applications and workflows that could be scaled up with current ability of monitors.
+> 1.2.
 
 # 2. Why Archive?
-What good is a road network without a map of the roads? Storing information in a harmonized format, enriched with metadata to be able to connect different 
+What good is a road network without a map of the roads? Storing information in a harmonized format, enriched with metadata to be able to connect different reports by things they have in common.
 
 > 2.1. harmonize the ~2400 archived blog posts to extract useful metadata, concretize themes etc.
 
-> tracing associations
-
 ***
 # References
+
+* [current version of the community-monitors map](https://christofvanwyk.github.io/commnuity-monitors/Map_Index.html "Index Map")
+* [view and comment the community monitors database here](https://docs.google.com/spreadsheets/d/1KQE_r0g6fgniXlygYdSrsEwZin0JXl1YzNrDSsG8pS8/edit?usp=sharing)
+[Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
+
 [1] Reference 1
 
 ### Support or Contact
