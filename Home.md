@@ -1,96 +1,28 @@
-# Project Wiki: Community Monitors Mapping project
-
-[Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
-
-> tracing associations
-
-## Quick Links
+###  Quick Links
 * [current version of the community-monitors map](https://christofvanwyk.github.io/commnuity-monitors/Map_Index.html "Index Map")
 * [view and comment the community monitors database here](https://docs.google.com/spreadsheets/d/1KQE_r0g6fgniXlygYdSrsEwZin0JXl1YzNrDSsG8pS8/edit?usp=sharing)
+[Follow Progress](https://github.com/christofvanwyk/commnuity-monitors/projects/1)
 
-## Introduction
 
-Commnuity Monitors are a [Bench Marks Foundation](https://www.bench-marks.org.za/) affiliated activists living and reporting about life and problems in mining affected areas. This project will aim to create a searchable map that includes the ~2440+ reports since 2016: [link](communitymonitors.net/). With a better overview of the work already done, it becomes easier to follow up on issues, as well as perhaps seeing the reports at a different scale and in relation to the mining operations. With basic training and some automation in place, Bench Marks Foundation will potentially have a powerful tool to communicate their work. 
+# What is goal of the Project?
 
-There are already solutions out there, that enable people to make maps like:
-* [Ushahidi](https://www.ushahidi.com/). This is a is mostly used for humanitarian & crisis response (31%), election monitoring & civic engagement (25%), human rights advocacy (19%) [*source*](https://www.ushahidi.com/uploads/case-studies/ImpactReport_2018.pdf "Report"). This platform, although very user friendly and excellent at receiving large amounts of pre-formatted surveys quickly (online surveys, also sms, twitter, csv import etc.), it lacks some freedom in how to display and manipulate the data in order to get better insights.
-* [Google Earth](https://earth.google.com/web/). This is a widely adopted and user friendly platform that makes it easy to create maps with your own points and shapes etc. However the .xml data capabilities are missing. The exported .kml file is interoperable with many applications, which makes it excellent if one needs a quick and dirty map.
-* [QGIS](https://www.qgis.org/en/site/) . A free, open source and powerful GIS program with many powerful plugins. 
-* [Mapbox](https://www.mapbox.com/) is an online mapping platform that's used by many [big companies](https://www.mapbox.com/showcase). It's free if you have less than 10,000 visits to your map in a month and it supports OpenStreetMap development. It's really flexible and I've used it to create the map sofar.
-* [OpenStreetMap](https://www.openstreetmap.org). This is the community created, open source backbone of geodata. Basically, if you don't exist either on Google Maps or OSM, you don't exist. There are many mining communities are "off the map". Anyone can edit and I am already busy adding in communities that didn't exist before. My account is [here](https://www.openstreetmap.org/user/sweetmap) and I can really recommend mapping as a relaxing evening activity. You can even import GPS data (see [section III](https://github.com/christofvanwyk/commnuity-monitors/blob/gh-pages/index.md#iii-content-creation))
+This digitally focussed project seeks to work on 2 interrelated levels.
 
-**there is no perfect application. What is important is that all these applications can be used in conjunction with the monitors'**
+1. train monitors to use digital tools that are already available to them (gps on smartphone, online surveys, metadata etc).
+2. make the existing archive accessible, informative, engageing by spending time and enriching the ~2400 reports monitors have been producing since 2012.
 
-## I: Enhance existing reports with Metadata
+# 1. Why Digital Training?
+Apart from using available smartphones to their full capacity (eg. gps, video), technology enables monitors to increase their capacity and productivity to access, store and disseminate large amounts of useful information in a structured manner. This can include digital surveys, digital mapping, sharing useful documents etc. 
+Above all, a digital workflow can be partially automamted, making it possible to spend more time doing activism and less time doing tedious work. 
 
-> archaeology
+> 1.1. test/taylor different digital applications and workflows that could be scaled up with current ability of monitors.
 
-### Tasks
+# 2. Why Archive?
+What good is a road network without a map of the roads? Storing information in a harmonized format, enriched with metadata to be able to connect different 
 
-- [x] scrape communitymonitors.net using [octoparse](https://www.octoparse.com/)
-- [x] download all images from blog
-- [x] format titles (2020)
-- [x] format authors (2020)
-- [x] format dates (2020)
-- [ ] geocode locations using [smartmonkey geocode](https://workspace.google.com/marketplace/app/geocoding_by_smartmonkey/1033231575312)
-- [ ] figure out how to format and store all media (photos, sounds, videos) in a structured way. 
-- [ ] In the cloud but link and backup-able (dropbox/drive)!?
-- [ ] link media to reports
-- [ ] extract geolocation from 
-- [x] extract keywords automatically (rough)
-- [ ] extract keywords manually (final)
+> 2.1. harmonize the ~2400 archived blog posts to extract useful metadata, concretize themes etc.
 
-## II: Status Quo - Capacity
-
->you either create the software or you are the software
-
-Survey community monitors capacity (time available, access to technology, transport etc.), capability (level of education, interests, skills, social connections etc.). Define and describe other issues that might hinder monitors’ work so that 
-
-### Tasks
-
-- [x] write survey [link](https://forms.gle/wAKFhBpPyGKcN5Aq6) (done Nov 2020)
-- [ ] feedback end editing
-- [ ] do we have profile pics of everyone?
-- [ ] maybe the monitors need their own fb group
-- [ ] format dates (2020)
-- [ ] geocode locations using [smartmonkey geocode](https://workspace.google.com/marketplace/app/geocoding_by_smartmonkey/1033231575312)
-- [ ] read 
-- [ ] this is an incomplete item
-
-## III: Content Creation
-
->liberate a thought into indeterminacy
-
-Enrich the data content from collection, storage and sending. 
-
-### Submitting information
-* [JotForm](https://www.jotform.com/pricing/)
-
-### Tasks
-
-- [ ] let's try using our GPSs (map points in space)
-- [ ] let's try using [Signal](https://signal.org/en/) to send files (WhatsApp wipes metadata like geolocation 😿).
-- [ ] panoramas?
-- [ ] picture = 1000 words.
-- [ ] crowdmapping?
-- [ ] editing a database together (google sheets)
-- [ ] in-App OpenStreetMap editor [street complete augmented reality app](https://play.google.com/store/apps/details?id=de.westnordost.streetcomplete&hl=en&gl=US), or [OSMand](https://osmand.net/)
-
-## IV: Dissemination
-
->The Medium is the Message
-
-### Tasks
-
-- [ ] Automate Facebook posts with [Zapier](https://zapier.com/) 🤖
-- [ ] embed some maps in emails
-- [ ] share pictures, memes
-- [ ] strategize on how to reach different NGOs
-- [ ] strategize on how to reach politicians
-- [ ] strategize on how to reach mining companies
-- [ ] strategize on how to reach ...
-
-[![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBNb25pdG9ycyAtLT4gQVxuICAgIEF7STogb2JzZXJ2ZX0gLS0-IEJ7SUk6IGRlc2NyaWJlfVxuICAgIEIgIC0tPiAgQ3tJSUk6IGVuaGFuY2V9XG4gICAgQyAtLT4gRHtJVjogZGlzc2VtaW5hdGV9XG4gICAgRCAtLT4gRVtSZWFkZXJzXVxuICAgIEQgLS0-IHx0YWtlIGNhcmUgb2YgaW5mb3JtYXRpb258RlsoVjogYXJjaGl2ZSldXG4gICAgRiAtLT4gfGFkZHMgY29udGV4dHwgQVxuICAgIEYgLS0-IHxhZGRzIHNjYWxlfCBCXG4gICAgRiAtLT4gfGFkZHMgc3Vic3RhbmNlfCBDXG4gICAgR1tFeHRlcm5hbCBJbmZvcm1hdGlvbl0gLS0-IEYiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBNb25pdG9ycyAtLT4gQVxuICAgIEF7STogb2JzZXJ2ZX0gLS0-IEJ7SUk6IGRlc2NyaWJlfVxuICAgIEIgIC0tPiAgQ3tJSUk6IGVuaGFuY2V9XG4gICAgQyAtLT4gRHtJVjogZGlzc2VtaW5hdGV9XG4gICAgRCAtLT4gRVtSZWFkZXJzXVxuICAgIEQgLS0-IHx0YWtlIGNhcmUgb2YgaW5mb3JtYXRpb258RlsoVjogYXJjaGl2ZSldXG4gICAgRiAtLT4gfGFkZHMgY29udGV4dHwgQVxuICAgIEYgLS0-IHxhZGRzIHNjYWxlfCBCXG4gICAgRiAtLT4gfGFkZHMgc3Vic3RhbmNlfCBDXG4gICAgR1tFeHRlcm5hbCBJbmZvcm1hdGlvbl0gLS0-IEYiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)
+> tracing associations
 
 ***
 # References
