@@ -2,10 +2,9 @@
 
 Bench Marks Foundation’ s focus is on corporate responsibility using a measuring instrument called [“Principles for Global Corporate Responsibility: Bench Marks for Measuring Business Performance.”](https://www.jussemper.org/Resources/Corporate%20Activity/principlesforglobalcorpora.html "Link")
 
-Community Monitors report on reality on the ground so that [mining], so that, ideally, companies acting unethically can be taken to account. Their work is pubilished on a [community monitors website](http://communitymonitors.net/). The reality however is much more complicated.
+Community Monitors represent mining affected communities and report on concrete reality on the ground. Their work is published on a [community monitors website](http://communitymonitors.net/).Ideally, companies acting unethically can be taken to account.  The reality however is much more complicated. In order to make this mandate concrete, all steps need to be described, critically examined and developed.
 
-Goal
-Financially viable, increase Monitor control of organization
+This wiki is structured by order of the following steps:
 
 - [I Observe](https://github.com/christofvanwyk/commnuity-monitors/wiki/I-Observe)
 - [II Describe](https://github.com/christofvanwyk/commnuity-monitors/wiki/II-Describe)
@@ -33,6 +32,8 @@ What good is a road network without a map of the roads? Storing information in a
 > 2.1. harmonize the ~2400 archived blog posts to extract useful metadata, concretize themes etc.
 
 ***
+
+Financially viable, increase Monitor control of organization
 # References
 
 * [current version of the community-monitors map](https://christofvanwyk.github.io/commnuity-monitors/Map_Index.html "Index Map")
