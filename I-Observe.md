@@ -1,6 +1,7 @@
-# Monitors
+# Details, not narratives
 
-## II: Status Quo - Capacity
+
+## Status Quo - Capacity
 
 >you either create the software or you are the software
 
