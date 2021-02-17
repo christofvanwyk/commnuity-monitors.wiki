@@ -5,7 +5,7 @@ Bench Marks Foundation’ s focus is on corporate responsibility using a measuri
 Community Monitors report on reality on the ground so that [mining], so that, ideally, companies acting unethically can be taken to account. Their work is pubilished on a [community monitors website](http://communitymonitors.net/). The reality however is much more complicated.
 
 Goal
-Financially viable, Monitor-controlled organization
+Financially viable, increase Monitor control of organization
 
 - [I Observe](https://github.com/christofvanwyk/commnuity-monitors/wiki/I-Observe)
 - [II Describe](https://github.com/christofvanwyk/commnuity-monitors/wiki/II-Describe)
