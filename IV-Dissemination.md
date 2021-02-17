@@ -1,4 +1,6 @@
-## IV: Dissemination
+# Funding and Training oppportunities
+- [South Africa Media Innovaiton Program](https://samip.mdif.org/)
+
 
 >The Medium is the Message
 
