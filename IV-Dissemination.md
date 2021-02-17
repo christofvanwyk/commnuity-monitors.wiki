@@ -1,6 +1,15 @@
-# Funding and Training oppportunities
-- [South Africa Media Innovaiton Program](https://samip.mdif.org/)
+# Profiles
+## Community Monitors
 
+The Community Monitors’ programme centres around activists who live in mining affected areas. The Benchmarks Foundation sees its function as “educational”.  whereas a broader definition might be more suitable.
+1.	Promote a critical space for discussion 
+2.	Explore 
+3.	Disseminate reports from the areas to the wider public and /
+
+## Training oppportunities
+
+## Funding
+- [South Africa Media Innovaiton Program](https://samip.mdif.org/)
 
 >The Medium is the Message
 
