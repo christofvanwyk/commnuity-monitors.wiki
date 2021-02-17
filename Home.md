@@ -1,3 +1,15 @@
+# Introduction
+
+Bench Marks Foundation’ s focus is on corporate responsibility using a measuring instrument called [“Principles for Global Corporate Responsibility: Bench Marks for Measuring Business Performance.”](https://www.jussemper.org/Resources/Corporate%20Activity/principlesforglobalcorpora.html "Link")
+
+Community Monitors report on reality on the ground so that [mining], so that, ideally, companies acting unethically can be taken to account. Their work is pubilished on a [community monitors website](http://communitymonitors.net/). The reality however is much more complicated.
+
+-[I Observe](https://github.com/christofvanwyk/commnuity-monitors/wiki/I-Observe)
+-[II Describe](https://github.com/christofvanwyk/commnuity-monitors/wiki/II-Describe)
+-[III Enhance](https://github.com/christofvanwyk/commnuity-monitors/wiki/III-Enhance)
+-[IV Dissminate](https://github.com/christofvanwyk/commnuity-monitors/wiki/IV-Disseminate)
+-[V Archive](https://github.com/christofvanwyk/commnuity-monitors/wiki/V-Future Developments)
+
 # What is goal of the Project?
 
 This digitally focussed project seeks to work on 2 interrelated levels.
