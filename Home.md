@@ -8,7 +8,7 @@ Community Monitors report on reality on the ground so that [mining], so that, id
 - [II Describe](https://github.com/christofvanwyk/commnuity-monitors/wiki/II-Describe)
 - [III Enhance](https://github.com/christofvanwyk/commnuity-monitors/wiki/III-Enhance)
 - [IV Dissminate](https://github.com/christofvanwyk/commnuity-monitors/wiki/IV-Disseminate)
-- [V Archive](https://github.com/christofvanwyk/commnuity-monitors/wiki/V-Future Developments)
+- [V Archive](https://github.com/christofvanwyk/commnuity-monitors/wiki/V-Archive)
 
 # What is goal of the Project?
 
