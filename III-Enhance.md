@@ -1,5 +1,6 @@
 # Enhance monitoring
 
+## Match up skill with 
 1. Who are the monitors?
 > Determine Capacity, Skills, Interests, Time, Hardware, data etc.
 2. What do they expect from being a monitor?
@@ -7,20 +8,37 @@
 3. Suggestions
 > Perhaps an open feedback mechanism
 
+## Enhance Monitor personal / professional development
+
+1. Determine interest
+2. Make learning material available
+3. Make feasibility studies for training:
+
+
 # Enhance problem definition (precision)
 
 1. Define the following potential failures and suggest possible resolutions
-> Lack of planning, resources, knowledge
+- Lack of planning
+- resources
+- knowledge
+
 2. Organize from easiest to solve to most difficult
-> start solving small problems imediately
+- start solving small problems imediately
 
-# Enhance Monitor personal / professional development
-
-1. Determine interest
-> radio, video, writing, software, data capture, photography, etc.
-2. Make learning material available
-> MOOC, Software
-3. Make feasibility studies for training:
-> Workshops, Formal course, University Degrees
+# Tools
+- radio
+- video
+- writing
+- Layout (https://www.scribus.net/)
+- software
+- data capture
+- photography
+- etc.
+# Training
+- MOOC
+- Software
+- Workshops
+- Formal course
+- University Degrees
 
 Observable experiences, facts
