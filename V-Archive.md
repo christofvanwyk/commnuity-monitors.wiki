@@ -1,5 +1,15 @@
 # IV Archive
 
+## Categories + Subcategories
+### Mines
+- Mine Name
+- Mine Owners
+- Holding Companies
+- Mineral
+
+### Places
+- 
+
 ## Written Reports
 
 ## Images
