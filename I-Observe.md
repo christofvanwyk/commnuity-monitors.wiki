@@ -1,4 +1,17 @@
 # Details, not narratives
+# Data Gathering
+- interviews
+- photos
+- samples (to be sent to laboratory)
+- feinstaub
+- geiger
+- ph
+- heavy metals
+
+
+# Public Information
+
+## South Africa: PAIA
 
 
 ## Status Quo - Capacity
