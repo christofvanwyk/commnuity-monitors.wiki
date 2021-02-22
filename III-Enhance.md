@@ -33,6 +33,7 @@
 - software
 - data capture
 - photography
+- earthquake measurement
 - etc.
 # Training
 - MOOC
