@@ -1,7 +1,20 @@
 # Data columns
 
 ## Categories + Subcategories
-### Mines
+### Trusted Reports (?)
+
+### Housing
+### Land
+
+### Community Resistance
+### Village and Township Information
+
+### Health
+### Social Issues
+
+### Environmental
+
+### Mines & Factories
 - Mine Name
 - Mine Owners
 - Holding Companies
