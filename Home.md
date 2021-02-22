@@ -1,3 +1,9 @@
+ / [I Observe](https://github.com/christofvanwyk/commnuity-monitors/wiki/I-Observe)
+ / [II Describe](https://github.com/christofvanwyk/commnuity-monitors/wiki/II-Describe)
+ / [III Enhance](https://github.com/christofvanwyk/commnuity-monitors/wiki/III-Enhance)
+ / [IV Dissminate](https://github.com/christofvanwyk/commnuity-monitors/wiki/IV-Disseminate)
+ / [V Archive](https://github.com/christofvanwyk/commnuity-monitors/wiki/V-Archive) /
+
 # Introduction
 
 Bench Marks Foundation’ s focus is on corporate responsibility using a measuring instrument called [“Principles for Global Corporate Responsibility: Bench Marks for Measuring Business Performance.”](https://www.jussemper.org/Resources/Corporate%20Activity/principlesforglobalcorpora.html "Link")
