@@ -26,6 +26,36 @@
 - start solving small problems imediately
 
 # Tools
+
+## Images
+### Image making/editing software (similar to Photoshop)
+- GIMP
+- Krita
+- Photopea
+
+### Photo enhancing software (similar to Lightroom)
+- Darktable
+- Raw Therapee
+
+### Illustration software (similar to Illustrator)
+- Inkscape
+- Vectr
+
+### Layout software (similar to InDesign)
+-Scribus
+- Lucidoress
+
+### Video Editing Software
+- DaVinci Resolve
+- Blender
+
+### Sound Editing
+- Audacity
+
+### Website design
+- BlueGriffon
+
+
 - radio
 - video
 - writing
