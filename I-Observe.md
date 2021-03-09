@@ -8,6 +8,15 @@
 - ph
 - heavy metals
 
+## Google Survey
+### Setup
+
+- [Make editable from sheet](https://www.techjunkie.com/edit-form-after-submit-google-forms/)
+
+## Mobile Messaging
+- [Moya App](https://moya.app)
+- What's  App integration 
+
 
 # Public Information
 
@@ -20,10 +29,7 @@
 
 Survey community monitors capacity (time available, access to technology, transport etc.), capability (level of education, interests, skills, social connections etc.). Define and describe other issues that might hinder monitors’ work so that 
 
-## Google Survey
-### Setup
 
-- [Make editable from sheet](https://www.techjunkie.com/edit-form-after-submit-google-forms/)
 
 # Mines
 # Areas
