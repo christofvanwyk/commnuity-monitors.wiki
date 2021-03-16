@@ -22,3 +22,21 @@ The Community Monitors’ programme centres around activists who live in mining 
 - [ ] strategize on how to reach politicians
 - [ ] strategize on how to reach mining companies
 - [ ] strategize on how to reach ...
+
+# Dissemination Paths
+
+## Legal Path
+
+## Economic Path
+
+## Social Path
+
+## Compliance Path
+
+## Political Path
+
+## Community Land Trust
+
+## Mandata Benefication
+
+https://safecast.org/
